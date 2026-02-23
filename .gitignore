@@ -1,0 +1,42 @@
+# Virtual environment – never commit (recreate with: python -m venv venv && pip install -r requirements.txt)
+venv/
+.venv/
+env/
+.env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Recordings & media – large and often private
+record/
+
+# Generated / regeneratable (others can run data_collector.py and train_model.py)
+artifacts/
+plots/
+data/*.csv
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
